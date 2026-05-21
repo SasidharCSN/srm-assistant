@@ -1,0 +1,15 @@
+fastapi>=0.103.0
+uvicorn>=0.23.2
+pypdfium2
+sentence-transformers>=2.2.2
+faiss-cpu>=1.7.4
+transformers>=4.33.0
+pydantic>=2.4.0
+torch
+groq>=0.4.2
+pymongo
+passlib[bcrypt]
+email-validator
+python-multipart
+python-docx
+python-pptx
